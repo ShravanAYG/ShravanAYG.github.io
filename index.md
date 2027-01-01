@@ -6,9 +6,9 @@ layout: default
 I post stuff which I find interesting here. Here are some of my notable projects and doohickeys which I have come up:
 
 ### Notable Projects
-- **[distZIP](https://github.com):** A network-distributed file compressor software
-- **[Neptune](https://github.com):** Standalone, data-driven functional emulator for a configurable tensor/GPU-like instruction set architecture
-- **[INS4Droid](https://github.com):** Inertial navigation system using built-in Android sensors
+- **[distZIP](https://github.com/ShravanAYG/distZIP):** A network-distributed file compressor software
+- **[Neptune](https://github.com/ShravanAYG/Neptune):** Standalone, data-driven functional emulator for a configurable tensor/GPU-like instruction set architecture
+- **[INS4Droid](https://github.com/ShravanAYG/INS4Droid):** Inertial navigation system using built-in Android sensors
 
 ## Blog Posts
 

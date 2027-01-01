@@ -1,3 +1,5 @@
 title: My Engineering Notes
 description: Projects, Linux setups, and code
-theme: minima
+theme: jekyll-theme-modernist
+show_downloads: false
+

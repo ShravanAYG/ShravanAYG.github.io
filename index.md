@@ -3,6 +3,12 @@ layout: default
 ---
 
 ## Welcome to my website
+<img 
+  src="/assets/shravan-ay.jpg" 
+  alt="Cropped section" 
+  style="width: 362px; height: 465px; object-fit: none; object-position: -127px -484px;"
+> Hello I am Shravan A Y.
+
 I post stuff which I find interesting here. Here are some of my notable projects and doohickeys which I have come up:
 
 ### Notable Projects

@@ -3,7 +3,7 @@ layout: default
 ---
 
 ## Welcome to my website
-<img src="/assets/shravan-ay.jpg" alt="Cropped section" style="width: 362px; height: 465px; object-fit: none; object-position: -127px -484px;"> 
+<img src="/assets/shravan-ay.jpg" alt="Cropped section" style="width: 362px; height: 465px; object-fit: none; object-position: -127px -484px;" width="40%"> 
 
 Hello I am Shravan A Y.
 
